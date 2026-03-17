@@ -1,7 +1,7 @@
 ## User Story
-As a [role], I need [function], so that [benefit]
+Sebagai pengguna, saya membutuhkan fitur login agar saya dapat mengakses akun saya.
 
 ## Acceptance Criteria
-Given ...
-When ...
-Then ...
+Given pengguna berada di halaman login  
+When pengguna memasukkan username dan password yang benar  
+Then pengguna berhasil masuk ke dashboard
